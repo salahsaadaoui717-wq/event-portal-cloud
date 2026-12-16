@@ -1,0 +1,9 @@
+
+{
+  "name": "event-portal-cloud",
+  "version": "1.0.0",
+  "description": "EventHub - Cloud Computing CI/CD project",
+  "scripts": {
+    "test": "node --test"
+  }
+}
