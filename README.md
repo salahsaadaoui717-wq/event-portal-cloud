@@ -13,7 +13,7 @@ workshops and professional events.
 - JavaScript
 - GitHub
 - GitHub Actions
-- Google Cloud / Firebase
+- Google Cloud / Firebase Hosting
 
 ## Project Features
 
@@ -22,13 +22,13 @@ workshops and professional events.
 - Event registration form
 - Automated testing
 - CI/CD pipeline
-- Firebase deployment
+- Firebase Hosting deployment
 
 ## Project Architecture
 
 The application is hosted using Firebase.
 GitHub Actions runs automated tests for every Pull Request.
-Successful changes are deployed to Azure.
+Successful changes are deployed to Firebase.
 
 ## Author
 
