@@ -13,7 +13,7 @@ workshops and professional events.
 - JavaScript
 - GitHub
 - GitHub Actions
-- Microsoft Azure Static Web Apps
+- Google Cloud / Firebase
 
 ## Project Features
 
@@ -22,11 +22,11 @@ workshops and professional events.
 - Event registration form
 - Automated testing
 - CI/CD pipeline
-- Azure deployment
+- Firebase deployment
 
 ## Project Architecture
 
-The application is hosted using Azure Static Web Apps.
+The application is hosted using Firebase.
 GitHub Actions runs automated tests for every Pull Request.
 Successful changes are deployed to Azure.
 
