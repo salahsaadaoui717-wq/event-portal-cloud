@@ -20,7 +20,3 @@ test("Homepage must contain registration form", () => {
 test("Homepage must contain event cards", () => {
     assert.match(html, /AI &amp; Innovation Conference|AI & Innovation Conference/);
 });
-
-test("Intentional failure demonstration", () => {
-    assert.equal(1, 2);
-});
